@@ -1,10 +1,10 @@
 import axios from 'axios';
 
-// Use relative URLs — Create React App dev server proxies /api/* to the backend
-// This is configured via "proxy": "http://backend:8000" in package.json
-// The browser calls localhost:3000/api/... and CRA forwards it to backend:8000
+const API_BASE_URL =
+  'https://ai-powered-e-commerce-recommendation-5fxb.onrender.com';
+
 const api = axios.create({
-  baseURL: '',
+  baseURL: API_BASE_URL,
   headers: { 'Content-Type': 'application/json' },
   timeout: 15000,
 });
