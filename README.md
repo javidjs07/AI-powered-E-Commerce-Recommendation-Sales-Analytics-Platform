@@ -1,5 +1,10 @@
 # 🛍️ AI Shop — AI-Powered E-Commerce Platform
 
+**Project page:** https://javidjs07.github.io/AI-powered-E-Commerce-Recommendation-Sales-Analytics-Platform/
+
+**Keywords:** ecommerce, recommendation system, collaborative filtering, content based filtering, fastapi, react, postgresql, docker, jwt, full stack
+
+
 A fully working end-to-end e-commerce platform with AI-powered product recommendations.
 
 ## 🚀 Quick Start (2 commands)
